@@ -25,11 +25,6 @@ def team_fielding_bref(team: str, start_season: int, end_season: Optional[int]=N
     end_season      : int : final season you want data for
     """
 
-    if start_season is None:
-        raise ValueError(
-            "You need to provide at least one season to collect data for. " +
-            "Try team_fielding_bref(season) or team_fielding_bref(start_season, end_season)."
-        )
     if end_season is None:
         end_season = start_season
 
